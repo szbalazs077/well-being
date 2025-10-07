@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 20px;
+  font-size: 1.5em;
+}
+.container {
+  padding: 20px;
+}
+.tip {
+  background: #fff;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 12px;
+  width: 80%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  font-size: 1.2em;
+}
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  margin: 10px;
+}
+button:hover {
+  background: #45a049;
+}
+#challenge, #offlineIdea {
+  font-size: 1.3em;
+  margin-top: 20px;
+  color: #333;
+}
+#score {
+  font-size: 1.4em;
+  margin-top: 15px;
+  color: #e67e22;
+}
+#badge {
+  font-size: 1.3em;
+  margin-top: 10px;
+  color: #2c3e50;
+}
+#timer {
+  font-size: 1.5em;
+  margin-top: 15px;
+  color: #d35400;
+}
+.dark-mode {
+  background: #222;
+  color: #ddd;
+}
+.dark-mode header {
+  background: #333;
+}
+.stats {
+  margin-top: 20px;
+  font-size: 1.1em;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}

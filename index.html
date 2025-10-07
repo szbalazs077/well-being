@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Digitális Well-being</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    🌱 Digitális Well-being – Kevesebb képernyő, több élmény!
+  </header>
+  <div class="container">
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+    <h2>Miért fontos?</h2>
+    <p>A túl sok képernyőidő fárasztja a szemet és elveszi az időt a játék, mozgás és barátkozás elől.</p>
+
+    <h2>Tippek</h2>
+    <div class="tip">📵 Lefekvés előtt 1 órával már ne használd a telefont!</div>
+    <div class="tip">🏀 Játssz inkább 30 percet a szabadban!</div>
+    <div class="tip">📚 Olvass el naponta pár oldalt egy könyvből!</div>
+    <div class="tip">👨‍👩‍👧‍👦 Tölts időt a családdal telefon nélkül!</div>
+
+    <h2>Napi kihívás</h2>
+    <button onclick="generateChallenge()">Új kihívás 🎲</button>
+    <p id="challenge"></p>
+    <button onclick="completeChallenge()">✅ Megcsináltam!</button>
+    <p id="score">Pontjaid: 0 ⭐</p>
+    <p id="badge">Jelenlegi szint: 🔰 Kezdő</p>
+
+    <h2>⏱️ Időzítő</h2>
+    <p id="timer">00:00</p>
+    <button onclick="startTimer(5)">Indíts 5 percet</button>
+    <button onclick="startTimer(15)">Indíts 15 percet</button>
+    <button onclick="startTimer(30)">Indíts 30 percet</button>
+
+    <h2>🎡 Pörgető kerék</h2>
+    <button onclick="spinWheel()">Pörgesd meg!</button>
+    <p id="wheelResult"></p>
+
+    <h2>🎲 Offline ötlet generátor</h2>
+    <button onclick="generateOfflineIdea()">Mutass egy ötletet</button>
+    <p id="offlineIdea"></p>
+
+    <h2>📊 Statisztika</h2>
+    <div class="stats">
+      <p id="statChallenges">Teljesített kihívások: 0</p>
+      <p id="statTime">Offline idő: 0 perc</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
